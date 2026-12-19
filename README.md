@@ -18,22 +18,23 @@ The first public release is being prepared. Its installer and user guide will ap
 
 ## What it does
 
-- **96 tools** on 8 tabs.
-- **248 diagrams,** each citing its source.
+- **99 tools:** 94 on 8 tabs (Home, QAQC, Statistics, Diagram, Structure, Discover, Maps & Drillhole, Window) plus 5 main tools that are always there.
+- **248 diagrams,** each citing its source, backed by a library of 333 references.
 - **12 deposit models** built in.
-- **QAQC report in Word:** 104 figures and 54 tables in one click.
-- **Domains and vectors,** with results written back to the table as columns.
-- **Machine learning, explained.**
+- **Reports in Word in one click:** an exploration report (about 100 figures and 50 tables on the demo project) and a full QAQC report.
+- **Domains and vectors,** with results written back to the table as columns; level zoning by elevation.
+- **Machine learning, explained:** PCA, clustering, decision trees and random forests, validated on whole drill holes.
 
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- 8 GB RAM
-- No admin rights needed (per-user install)
+- About 450 MB of disk space
+- 8 GB RAM recommended (large tables with many charts open use 1–2 GB)
+- No admin rights needed (per-user install) and no internet connection
 
 ## Install and update
 
-1. Download `OmniSyte-Setup-<version>.exe` from the [latest release](https://github.com/Aroharyo/omnisyte/releases/latest).
+1. Download `OmniSyte-Analytics-Setup-<version>.exe` from the [latest release](https://github.com/Aroharyo/omnisyte/releases/latest).
 2. Run it. It installs for your Windows user only, with no admin rights. If SmartScreen warns, choose **More info › Run anyway** (the installer is not code-signed yet).
 3. Optional: check the download with `Get-FileHash .\<file>.exe` in PowerShell and compare it with the SHA-256 in the release notes.
 4. To update, run the new setup over the old one. Your projects and settings stay.
@@ -44,7 +45,7 @@ The user guide (PDF) is attached to each release, next to the installer.
 
 ## Your data
 
-Offline by default: no account, no licence server, no telemetry and no automatic updates. Online features (base maps, look-ups) work only in the network mode you choose, every web request is written to a log you can read in the app, and an IT policy file can lock the mode.
+Offline by default: no account, no licence server, no telemetry and no automatic updates. OmniSyte needs no internet at all — the only links that leave it are reference links (DOIs), and they open in your web browser after asking. Every web request is written to a log you can read in the app, and an IT policy file can lock the network mode. Your projects stay on your computer.
 
 ## Part of the Omni Platform
 
