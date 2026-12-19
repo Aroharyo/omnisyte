@@ -5,11 +5,11 @@ User-facing release notes, newest first. Each version's installer and user guide
 
 ## [Unreleased]
 
-The first public release is being prepared. It will be version 3.6.1, described below.
+The first public release is being prepared.
 
 ## [3.6.1] - 2026-12-04
 
-The first version planned for public download. What it brings since the previous internal versions:
+The current version. What it brings since the previous internal versions:
 
 ### New
 - **Level zoning** (Discover): see at which elevation each element is strongest, the target against shallow and deep pathfinders.
