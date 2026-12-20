@@ -5,11 +5,18 @@ User-facing release notes, newest first. Each version's installer and user guide
 
 ## [Unreleased]
 
-The first public release is being prepared.
+## [3.6.2] - 2026-12-20 (first public release)
+
+The first public download. Same features as 3.6.1 below, prepared for release:
+- Packaged with a proper licence agreement; your projects, files and settings are unchanged.
+- The user guide's import chapter now shows the built-in demo data.
+
+**Download:** `OmniSyte-Analytics-Setup-3.6.2.exe` (per-user install, no admin rights), checked with `SHA256SUMS.txt`;
+the user guide `OmniSyte_User_Guide_V3.5.pdf`; for IT, `OmniSyte-3.6.2-IT_Pack.zip`.
 
 ## [3.6.1] - 2026-12-04
 
-The current version. What it brings since the previous internal versions:
+Internal version (not published). What it brings since the previous internal versions:
 
 ### New
 - **Level zoning** (Discover): see at which elevation each element is strongest, the target against shallow and deep pathfinders.

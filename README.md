@@ -2,7 +2,7 @@
 <h1 align="center">OmniSyte <sub><sup>Analytics</sup></sub></h1>
 <p align="center"><b>Explore data. Reveal patterns. Discover insight.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omnisyte/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.6.1-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omnisyte/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-3.6.2-0AA9C0?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-DISCOVER%20%C2%B7%20ANALYSE-33434F?style=flat-square">
@@ -12,7 +12,7 @@ The analytics app of the Omni Platform: from raw assay tables to a written repor
 
 ## Download
 
-The first public release is being prepared. Its installer and user guide will appear on the Releases page.
+Download `OmniSyte-Analytics-Setup-3.6.2.exe` and the user guide (PDF) from the latest release below.
 
 **→ [Latest release](https://github.com/Aroharyo/omnisyte/releases/latest)** · [All releases](https://github.com/Aroharyo/omnisyte/releases) · [What's new](CHANGELOG.md)
 
